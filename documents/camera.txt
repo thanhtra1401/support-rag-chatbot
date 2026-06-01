@@ -1,0 +1,5 @@
+Camera troubleshooting:
+
+- Clean camera lens.
+- Update software.
+- Reset camera settings.

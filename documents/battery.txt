@@ -1,0 +1,6 @@
+Battery drain troubleshooting:
+
+- Reduce screen brightness.
+- Enable power saving mode.
+- Close background applications.
+- Check battery health.

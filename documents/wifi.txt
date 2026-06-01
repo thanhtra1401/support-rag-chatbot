@@ -1,0 +1,5 @@
+WiFi troubleshooting:
+
+- Restart router.
+- Forget and reconnect network.
+- Reset network settings.
